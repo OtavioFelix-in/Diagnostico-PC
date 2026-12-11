@@ -1,4 +1,4 @@
-<h1 align="center">Diagnostico-PC</h1>
+<h1 align="center">Diagnóstico-PC</h1>
 
 <p align="center">
   <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=flat-square">
