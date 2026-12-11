@@ -52,20 +52,20 @@ Dados fictícios.
 
 ```
 === DISCO ============================================================
-  [OK     ] NVMe - SSD, 476,9 GB, saude: Healthy
-  [OK     ] C: 146,3 GB livres de 447,2 GB (33% livre)
+  [OK     ] Disco0 - SSD, 512,0 GB, saude: Healthy
+  [OK     ] C: 200,0 GB livres de 400,0 GB (50% livre)
 
 === RESUMO ===========================================================
   Disco         #################### 100/100
-  Estabilidade  ################....  80/100
+  Estabilidade  ##################..  90/100
 
-  NOTA GERAL: 96/100 - Saudavel
+  NOTA GERAL: 95/100 - Saudavel
 
   O QUE FAZER (mais urgente primeiro):
-  1. [ATENCAO] Hardware: RAM: 15,6 GB no total, 2,5 GB livre (84% em uso)
+  1. [ATENCAO] Hardware: RAM: 16,0 GB no total, 3,0 GB livre (81% em uso)
        -> Memoria quase cheia: pode causar lentidao.
 
-  Total: 19 OK  |  3 atencao  |  0 critico(s)
+  Total: 20 OK  |  2 atencao  |  0 critico(s)
 ```
 
 ## Limites
